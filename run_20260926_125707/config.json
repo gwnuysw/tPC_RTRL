@@ -1,0 +1,80 @@
+{
+ "RAW_DIR": ".",
+ "DECIM": 25,
+ "N_PRETRAIN_FILES": 3,
+ "N_STREAM_FILES": 11,
+ "DRIFT_SNAPSHOT": 3,
+ "TRAJ_STEPS": 606,
+ "LOWVEL_STEPS": 50,
+ "DIM_X": 128,
+ "DIM_O": 128,
+ "INFER_STEP": 3,
+ "INFER_DT": 1.0,
+ "INFER_MOM": 0.9,
+ "SEED": 0,
+ "SEEDS": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "LR": 5e-05,
+ "LR_SCALE": {},
+ "LR_TAU": 1.0,
+ "PRETRAIN_REPEATS": 5,
+ "PREC_U": 0.16666666666666666,
+ "SEG_LEN": 200,
+ "SEG_STRIDE": 100,
+ "N_SEGS": 30,
+ "FILT_PERIODS": [
+  1,
+  10,
+  25,
+  100
+ ],
+ "FILT_ITERS": 100,
+ "FILT_LR": 1.0,
+ "FILT_MOM": 0.9,
+ "FILT_GUARD": 1000.0,
+ "CTRL_PRIOR": "prev",
+ "CTRL_HORIZONS": [
+  1,
+  2,
+  4,
+  8,
+  16
+ ],
+ "CTRL_N_PROBES": 30,
+ "CTRL_N_ITER": 50,
+ "CTRL_DT_ACT": 0.1,
+ "CTRL_U_CLIP": 5.0,
+ "SWEEP_METHOD": "tpc_rtrl_iter",
+ "SWEEP_STEPS": [
+  5,
+  7,
+  10
+ ],
+ "SWEEP_SEEDS": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "CTRL_ITER_PROBE": [
+  0,
+  2,
+  5,
+  10,
+  20,
+  50
+ ],
+ "CTRL_PROBE_H": 16,
+ "QUICK": false
+}

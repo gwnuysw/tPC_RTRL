@@ -1,0 +1,28 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+
+# ── 가상환경 (저장소 안에 만들었을 때 대비) ─────────────
+.venv/
+venv/
+env/
+
+# ── Jupyter ─────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── 데이터 ──────────────────────────────────────────────
+# Industrial Robot Identification Benchmark 원자료 (공개 데이터, 약 207MB)
+# 출처: Weigand et al., TU Kaiserslautern (논문 참고문헌 [11], [12])
+raw_data/
+
+# ── 실험 산출물 ─────────────────────────────────────────
+# 노트북을 새로 실행하면 results/run_YYYYmmdd_HHMMSS/ 가 생성됨.
+# 논문에 쓴 결과(run_20260926_125707/)는 저장소 루트에 있어 추적됨.
+results/
+
+# ── OS / 편집기 ─────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
